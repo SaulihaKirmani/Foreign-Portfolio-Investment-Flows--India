@@ -29,7 +29,7 @@ Are foreign investors leaving India? This project tracks foreign portfolio inves
 NSDL web pages → **R** (parsing and cleaning) → **MySQL** (fact and dimension tables, views) → **Power BI** (star schema, DAX, dashboard)
 
 ```
-R/fpi-work.R        parses the saved pages and loads the fact tables
+fpi-work.R        parses the saved pages and loads the fact tables
 sql/Fpi-SQL.sql     dimension tables, views and validation queries
 powerbi/            Power BI report
 screenshots/        dashboard pages
