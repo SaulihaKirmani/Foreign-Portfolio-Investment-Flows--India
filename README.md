@@ -23,6 +23,7 @@ Are foreign investors leaving India? This project tracks foreign portfolio inves
 ![Flows and holdings](screenshots/page1.png)
 ![Sector buying and selling](screenshots/page2.png)
 ![Asset classes and sector groups](screenshots/page3.png)
+[Download the Power BI file](powerbi/fpi-flows.pbix)
 
 ## Tools and data flow
 
